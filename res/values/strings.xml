@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Force Torch</string>
+    <string name="toggle_name">Torch Toggle</string>
+    <string name="tile_name">Force Torch</string>
+</resources>
